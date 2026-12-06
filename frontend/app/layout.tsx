@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import "./globals.css";
 
 export const metadata: Metadata = {
   title: "NOVA AI STUDIO",
-  description: "منصة إبداعية مدعومة بالذكاء الاصطناعي",
+  description: "منصة إبداعية متطورة مدعومة بالذكاء الاصطناعي",
 };
 
 export default function RootLayout({
